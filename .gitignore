@@ -1,0 +1,27 @@
+# Raw stimulus videos (large binaries — not part of this repo)
+videos/
+*.mp4
+
+# Large derived / intermediate arrays
+*.npy
+*.npz
+
+# Pretrained model weights (auto-downloaded by ultralytics)
+*.pt
+*.pth
+*.onnx
+
+# Checkpoint / cache directories
+.ckpt/
+__pycache__/
+*.pyc
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
+~$*
+
+# Python environments
+.venv/
+venv/
+env/

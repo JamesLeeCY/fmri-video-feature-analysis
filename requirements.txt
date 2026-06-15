@@ -1,0 +1,6 @@
+numpy
+pandas
+opencv-python
+matplotlib
+scipy
+ultralytics   # YOLOv8 object detection (used by 04_object_entropy.py)

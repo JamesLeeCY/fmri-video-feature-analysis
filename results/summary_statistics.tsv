@@ -1,0 +1,5 @@
+metric	nature_mean	nature_std	urban_mean	urban_std	t_stat	p_value	cohens_d
+H_spatial	6.3604	2.2748	6.5832	2.3612	-2.0373	0.04177	0.0961
+ME	1.0117	2.5941	3.7749	4.9761	-14.756	0.0	0.6964
+H_temporal	1.4766	0.7214	1.9021	1.1868	-9.1806	0.0	0.4333
+H_object	0.0331	0.1557	0.8224	0.436	-39.687	0.0	2.4111
